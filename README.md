@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I'm Ankit Ray 👋
 
-<!--
-**NEEELIFIED/NEEELIFIED** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Scientist** | Python, Machine Learning, LLMs | Bengaluru, India
 
-Here are some ideas to get you started:
+Computer Science graduate from KIIT (2026). I build machine learning systems and LLM-powered applications, from experiments and evaluation to production services.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work with
+
+**Languages:** Python
+
+**ML and LLMs:** LangChain, LangGraph, embeddings and retrieval, model evaluation
+
+**Backend:** FastAPI, Redis
+
+### What I write about
+
+I share short, measured experiments on LinkedIn: embedding truncation with Matryoshka representation learning, replacing LLM agents with small models where the task allows it, and LangGraph persistence.
+
+### Projects on this profile
+
+SMS spam classifier, credit card fraud detection, face mask detection, car price prediction and weather prediction analysis.
+
+### Connect
+
+LinkedIn: https://www.linkedin.com/in/ankitraydev
